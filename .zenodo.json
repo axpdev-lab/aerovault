@@ -1,0 +1,32 @@
+{
+  "title": "AeroVault",
+  "description": "AeroVault is a Rust library and command line tool for encrypted single-file vaults. It stores files in a portable container protected with AES-256-GCM-SIV, Argon2id key derivation and AES-256 key wrapping, with optional ChaCha20-Poly1305 cascade encryption, deduplication and compression. It also creates detached Reed-Solomon recovery files that can repair a damaged vault or any other file.",
+  "creators": [
+    {
+      "name": "P., A.",
+      "orcid": "0009-0000-0577-0061",
+      "affiliation": "Axpdev Lab"
+    }
+  ],
+  "access_right": "open",
+  "license": "mpl-2.0",
+  "upload_type": "software",
+  "language": "eng",
+  "keywords": [
+    "encryption",
+    "encrypted container",
+    "AES-256-GCM-SIV",
+    "Argon2id",
+    "error correction",
+    "Reed-Solomon",
+    "deduplication",
+    "Rust"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://docs.rs/aerovault",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-softwaredocumentation"
+    }
+  ]
+}
