@@ -8,6 +8,13 @@
       "affiliation": "Axpdev Lab"
     }
   ],
+  "contributors": [
+    {
+      "name": "Kirsh, Ehud",
+      "orcid": "0009-0003-8688-6155",
+      "type": "Researcher"
+    }
+  ],
   "access_right": "open",
   "license": "mpl-2.0",
   "upload_type": "software",
@@ -27,6 +34,11 @@
       "identifier": "https://docs.rs/aerovault",
       "relation": "isDocumentedBy",
       "resource_type": "publication-softwaredocumentation"
+    },
+    {
+      "identifier": "10.5281/zenodo.25732725",
+      "relation": "isRequiredBy",
+      "resource_type": "software"
     }
   ]
 }

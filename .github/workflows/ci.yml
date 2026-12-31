@@ -26,6 +26,10 @@ jobs:
         with:
           persist-credentials: false
 
+      - name: Zenodo and citation metadata agree
+        if: matrix.os == 'ubuntu-latest'
+        run: python3 .github/scripts/test_citation_metadata.py -v
+
       - name: Install Rust toolchain
         uses: dtolnay/rust-toolchain@stable
         with:
